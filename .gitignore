@@ -1,0 +1,52 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Documentation (excluded from repo)
+doc_transcript_model/
+
+# Claude Code
+.claude/
+
+# Model checkpoints & weights (too large for GitHub)
+scratch_model/checkpoints/
+scratch_model/logs/
+model_wsp_dutch/checkpoints/
+model_wsp_dutch/final_model/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.bin
+
+# Training data (audio files too large)
+data_model_dutch_train/rec_dutch_ago/
+data_model_dutch_train/segments/
+data_model_dutch_train/tarnscription.JSON/
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
